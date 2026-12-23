@@ -1,0 +1,11 @@
+name: i090
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: run probe
+        run: python3 probe_i090.py
